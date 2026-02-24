@@ -1,0 +1,1 @@
+markdown - v0.5 Beta: Engine funcional e GUI base - v0.6: Sistema de gravação USB real - v0.8: Multi-ISO avançado e persistência - v0.9: Release Candidate - v1.0: Produção estável, Secure Boot completo, GUI avançada, Pipeline CI/CD_
